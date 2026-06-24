@@ -1,0 +1,20 @@
+{
+  "float32": {
+    "path": "results/tflite\\efficientnet_lite3_float32.tflite",
+    "size_kb": 27562.2,
+    "latency_ms": 29.59,
+    "quantization": "none"
+  },
+  "float16": {
+    "path": "results/tflite\\efficientnet_lite3_float16.tflite",
+    "size_kb": 13834.7,
+    "latency_ms": 30.51,
+    "quantization": "float16"
+  },
+  "int8": {
+    "path": "results/tflite\\efficientnet_lite3_int8.tflite",
+    "size_kb": 7949.0,
+    "latency_ms": 23.61,
+    "quantization": "int8"
+  }
+}
